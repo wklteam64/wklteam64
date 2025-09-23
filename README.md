@@ -10,7 +10,7 @@
 
 ## Instrukcje urządzeń opracowanych w firmie WKL TEAM64
 
-* ###  Instrukcja użytkownika dla bramki ARTNET "PROMYK 2.00" 
+* ###  [Instrukcja użytkownika dla bramki ARTNET "PROMYK 2.00"] (https://github.com/wklteam64/promyk_manuals/blob/main/promyk2_00_instrukcja_obslugi_.pdf)
 * ###  Instrukcja użytkownika dla bramki ARTNET "PROMYK 3.00"
 * ###  Instrukcja użytkownika dla bramki ARTNET "PROMYK 3.50" 
 * ###  Instrukcja użytkownika dla bramki ARTNET "PROMYK 3.60" 
