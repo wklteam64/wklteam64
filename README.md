@@ -24,7 +24,7 @@
 ### Kanały filmowe YOUTUBE
 
 * poradniki techniczne dla DMX512, bramek ARTNET,SACN, USB DNX512, oprogramowania DMX512, konwerterów USB/LPG,BRC24,VAG, PLC SIEMENS, PLC MODICON [kanał Youtube KWMATIK](https://www.youtube.com/@KWMATIK)
-* tematyka DMX512, ARTNET ,SACN [kanał YT firmy WKL TEAM64]
+* tematyka DMX512, ARTNET ,SACN [kanał YT firmy WKL TEAM64](https://www.youtube.com/@wklteam6494)
 
 
 <footer>
