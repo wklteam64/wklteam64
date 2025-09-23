@@ -21,10 +21,10 @@
 * WKL TEAM64 Blogspot [link](https://wklteam64.blogspot.com/)
 * KWMATIK Blogspot [link](https://kwmatik.blogspot.com/)
 
-### Kanały filmowe
+### Kanały filmowe YOUTUBE
 
-* poradniki techniczne dla DMX512, bramek ARTNET, USB DNX512, oprogramowania DMX512, konwerterów USB/LPG,BRC24,VAG, PLC SIEMENS, PLC MODICON [kanał Youtube](https://www.youtube.com/@KWMATIK)
-*  
+* poradniki techniczne dla DMX512, bramek ARTNET,SACN, USB DNX512, oprogramowania DMX512, konwerterów USB/LPG,BRC24,VAG, PLC SIEMENS, PLC MODICON [kanał Youtube KWMATIK](https://www.youtube.com/@KWMATIK)
+* tematyka DMX512, ARTNET ,SACN [kanał YT firmy WKL TEAM64]
 
 
 <footer>
