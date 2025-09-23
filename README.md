@@ -19,9 +19,10 @@
 
 * Na stronie firmowej [link](https://wklteam64.pl/index.php/blog/)
 * WKL TEAM64 Blogspot [link](https://wklteam64.blogspot.com/)
-* 
-*
-*
+* KWMATIK Blogspot [link](https://kwmatik.blogspot.com/)
+
+###
+
 
 <footer>
 
